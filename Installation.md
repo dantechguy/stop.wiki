@@ -1,4 +1,4 @@
-## Install with `pip`
+### Install with `pip`
 
 In command prompt / terminal, try one of the following commands:
 
@@ -12,7 +12,7 @@ In command prompt / terminal, try one of the following commands:
 
 `pip install stop`
 
-## Download file
+### Download file
 
 If you cannot or do not want to use `pip`, then you can also download the S.To.P files directly from here:
 
