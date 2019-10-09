@@ -1,5 +1,3 @@
-# Installation
-
 ## Install with `pip`
 
 In command prompt / terminal, try one of the following commands:
