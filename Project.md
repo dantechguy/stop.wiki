@@ -396,7 +396,7 @@ project.run()
 **Description:**
 Broadcasts a message for others to receive, and waits until all other scripts from it have finished.
 
-[[docs/tscripts/send_broadcast_and_wait.png]]
+[[https://github.com/dantechguy/stop/docs/tscripts/send_broadcast_and_wait.png]]
 
 ```python
 import stop
