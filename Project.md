@@ -398,7 +398,7 @@ Broadcasts a message for others to receive, and waits until all other scripts fr
 
 <img src="./tscripts/send_broadcast_and_wait.png" height="200px">
 
-![](https://raw.githubusercontent.com/dantechguy/stop/master/docs/tblocks/send_broadcast_and_wait.png)
+![](https://raw.githubusercontent.com/dantechguy/stop/master/docs/tscripts/send_broadcast_and_wait.png)
 
 ```python
 import stop
