@@ -356,12 +356,12 @@ project.run()
 
 ---
 
-### `Project.send_broadcast_and_wait()` <img src="./tblocks/send_broadcast_and_wait.png" height="30px">
+### `Project.send_broadcast_and_wait()` <img src="https://raw.githubusercontent.com/dantechguy/stop/master/docs/tblocks/send_broadcast_and_wait.png" height="30px">
 
 **Description:**
 Broadcasts a message for others to receive, and waits until all other scripts from it have finished.
 
-<img src="./tscripts/send_broadcast_and_wait.png" height="200px">
+<img src="https://raw.githubusercontent.com/dantechguy/stop/master/docs/tscripts/send_broadcast_and_wait.png" height="200px">
 
 ```python
 import stop
@@ -391,12 +391,10 @@ project.run()
 
 ---
 
-### `Project.send_broadcast_and_wait()` <img src="./tblocks/send_broadcast_and_wait.png" height="30px">
+### `Project.send_broadcast_and_wait()` <img src="https://raw.githubusercontent.com/dantechguy/stop/master/docs/tblocks/send_broadcast_and_wait.png" height="30px">
 
 **Description:**
 Broadcasts a message for others to receive, and waits until all other scripts from it have finished.
-
-<img src="/docs/tscripts/send_broadcast_and_wait.png" height="200px">
 
 <img src="https://raw.githubusercontent.com/dantechguy/stop/master/docs/tscripts/send_broadcast_and_wait.png" height="200px">
 
