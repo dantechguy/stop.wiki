@@ -40,12 +40,12 @@ project.run()
 
 ---
 
-### `Project.stop()` <img src="./tblocks/stop_all.png" height="30px">
+### `Project.stop()` <img src="https://raw.githubusercontent.com/dantechguy/stop/master/docs/tblocks/stop_all.png" height="30px">
 
 **Description:**
 Stops the entire project and closes the window. All code after `project.run()` will then be run.
 
-<img src="./tscripts/stop_all.png" height="70px">
+<img src="https://raw.githubusercontent.com/dantechguy/stop/master/docs/tscripts/stop_all.png" height="70px">
 
 ```python
 import stop
@@ -64,12 +64,12 @@ project.run()
 
 ---
 
-### `Project.wait()` <img src="./tblocks/wait_seconds.png" height="30px">
+### `Project.wait()` <img src="https://raw.githubusercontent.com/dantechguy/stop/master/docs/tblocks/wait_seconds.png" height="30px">
 
 **Description:**
 Pauses the current script for a number of seconds, or for one frame.
 
-<img src="./tscripts/wait_seconds.png" height="100px">
+<img src="https://raw.githubusercontent.com/dantechguy/stop/master/docs/tscripts/wait_seconds.png" height="100px">
 
 ```python
 import stop
@@ -93,12 +93,12 @@ project.run()
 
 ---
 
-### `Project.switch_backdrop_to()` <img src="./tblocks/switch_backdrop_to.png" height="30px">
+### `Project.switch_backdrop_to()` <img src="https://raw.githubusercontent.com/dantechguy/stop/master/docs/tblocks/switch_backdrop_to.png" height="30px">
 
 **Description:**
 Changes the backdrop to a given image
 
-<img src="./tscripts/switch_backdrop_to.png" height="130px">
+<img src="https://raw.githubusercontent.com/dantechguy/stop/master/docs/tscripts/switch_backdrop_to.png" height="130px">
 
 ```python
 import stop
@@ -125,12 +125,12 @@ project.run()
 
 ---
 
-### `Project.next_backdrop()` <img src="./tblocks/next_backdrop.png" height="30px">
+### `Project.next_backdrop()` <img src="https://raw.githubusercontent.com/dantechguy/stop/master/docs/tblocks/next_backdrop.png" height="30px">
 
 **Description:**
 Changes to the next backdrop
 
-<img src="./tscripts/next_backdrop.png" height="100px">
+<img src="https://raw.githubusercontent.com/dantechguy/stop/master/docs/tscripts/next_backdrop.png" height="100px">
 
 ```python
 import stop
@@ -150,12 +150,12 @@ project.run()
 
 ---
 
-### `Project.green_flag()` <img src="./tblocks/green_flag.png" height="40px">
+### `Project.green_flag()` <img src="https://raw.githubusercontent.com/dantechguy/stop/master/docs/tblocks/green_flag.png" height="40px">
 
 **Description:**
 Adds a function (or 'script') to the 'green flag' event. This means it will run when the project starts.
 
-<img src="./tscripts/green_flag.png" height="130px">
+<img src="https://raw.githubusercontent.com/dantechguy/stop/master/docs/tscripts/green_flag.png" height="130px">
 
 ```python
 import stop
@@ -181,12 +181,12 @@ project.run()
 
 ---
 
-### `Project.key_pressed()` <img src="./tblocks/key_pressed.png" height="40px">
+### `Project.key_pressed()` <img src="https://raw.githubusercontent.com/dantechguy/stop/master/docs/tblocks/key_pressed.png" height="40px">
 
 **Description:**
 Adds a function (or 'script') to the 'key pressed' event. This means it will run when the chosen key is pressed.
 
-<img src="./tscripts/key_pressed.png" height="170px">
+<img src="https://raw.githubusercontent.com/dantechguy/stop/master/docs/tscripts/key_pressed.png" height="170px">
 
 ```python
 import stop
@@ -220,12 +220,12 @@ project.run()
 
 ---
 
-### `Project.sprite_clicked()` <img src="./tblocks/sprite_clicked.png" height="40px">
+### `Project.sprite_clicked()` <img src="https://raw.githubusercontent.com/dantechguy/stop/master/docs/tblocks/sprite_clicked.png" height="40px">
 
 **Description:**
 Adds a function (or 'script') to the 'sprite clicked' event. This means it will run when the chosen sprite is clicked on.
 
-<img src="./tscripts/sprite_clicked.png" height="70px">
+<img src="https://raw.githubusercontent.com/dantechguy/stop/master/docs/tscripts/sprite_clicked.png" height="70px">
 
 ```python
 import stop
@@ -252,12 +252,12 @@ project.run()
 
 ---
 
-### `Project.backdrop_switched_to()` <img src="./tblocks/backdrop_switched_to.png" height="40px">
+### `Project.backdrop_switched_to()` <img src="https://raw.githubusercontent.com/dantechguy/stop/master/docs/tblocks/backdrop_switched_to.png" height="40px">
 
 **Description:**
 Adds a function (or 'script') to the 'backdrop switched' event. This means it will run when the backdrop switches to the one you choose.
 
-<img src="./tscripts/backdrop_switched_to.png" height="100px">
+<img src="https://raw.githubusercontent.com/dantechguy/stop/master/docs/tscripts/backdrop_switched_to.png" height="100px">
 
 ```python
 import stop
@@ -284,12 +284,12 @@ project.run()
 
 ---
 
-### `Project.broadcast_received()` <img src="./tblocks/broadcast_received.png" height="40px">
+### `Project.broadcast_received()` <img src="https://raw.githubusercontent.com/dantechguy/stop/master/docs/tblocks/broadcast_received.png" height="40px">
 
 **Description:**
 Adds a function (or 'script') to the broadcast message event you choose. This means it will run when you broadcast that message.
 
-<img src="./tscripts/broadcast_received.png" height="200px">
+<img src="https://raw.githubusercontent.com/dantechguy/stop/master/docs/tscripts/broadcast_received.png" height="200px">
 
 ```python
 import stop
@@ -321,12 +321,12 @@ project.run()
 
 ---
 
-### `Project.send_broadcast()` <img src="./tblocks/send_broadcast.png" height="30px">
+### `Project.send_broadcast()` <img src="https://raw.githubusercontent.com/dantechguy/stop/master/docs/tblocks/send_broadcast.png" height="30px">
 
 **Description:**
 Broadcasts a message for others to receive.
 
-<img src="./tscripts/send_broadcast.png" height="200px">
+<img src="https://raw.githubusercontent.com/dantechguy/stop/master/docs/tscripts/send_broadcast.png" height="200px">
 
 ```python
 import stop
